@@ -7,7 +7,7 @@ const Form = (props) => {
         let arr = [...props.notes]
         arr.push({title,desc});
         props.setnotes(arr);
-        console.log(props.notes)
+        localStorage.setItem('userdata',JSON.stringify(arr));
         setTitle('')
         setDesc('')
     }

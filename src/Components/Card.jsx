@@ -9,6 +9,7 @@ const Card = ({notes , setnotes ,elem ,idx}) => {
         let arr = [...notes]
         arr.splice(idx,1)
         setnotes(arr);
+        localStorage.setItem('userdata',JSON.stringify(arr));
     }} className='w-[110%] active:scale-95 bg-red-600 rounded-sm text-white font-bold py-[3px]'>Delete</button>
     </div>
   )
